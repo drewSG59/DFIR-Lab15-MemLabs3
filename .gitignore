@@ -1,0 +1,7 @@
+*.raw
+*.vmem
+*.7z
+*.zip
+venv/
+__pycache__/
+.DS_Store

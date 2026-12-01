@@ -1,0 +1,467 @@
+0xafaec8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\tools[1]
+0xc5f4b0	\Users\hello\AppData\Local\Microsoft\Windows\History\History.IE5\index.dat
+0x1163250	\Users\hello\AppData\Local\Microsoft\Windows\WER\ReportQueue\NonCritical_Microsoft Window_bd5996727e9ea1acda90841fa2c99a88df4fb9d6_cab_08fcfd1b\PkgFCBD.cab
+0x1163f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\th[1].jpg
+0x11c12f0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAuTnto[1].png
+0x1bf4f80	\Users\hello\AppData\Local\Microsoft\Internet Explorer\Recovery\Last Active\RecoveryStore.{5CA04080-B76A-11E8-AA89-080027B4BF34}.dat
+0x308df80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNIP4D[1].jpg
+0x37cbac0	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\6BADA8974A10C4BD62CC921D13E43B18_BEB37ABADF39714871232B4792417E04
+0x3f7cbd0	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\hello@google[1].txt
+0x4155470	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAAtDTI[1].jpg
+0x4db4038	\Users\hello\Links\RecentPlaces.lnk
+0x4f34148	\Users\hello\Desktop\suspision1.jpeg
+0x629ceb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BB6xwdr[1].png
+0x68610e8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBMWckP[1].jpg
+0x6a4dad8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBND2yV[1].jpg
+0x6a993e8	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\57C8EDB95DF3F0AD4EE2DC2B8CFD4157
+0x6be6688	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AA8wjma[1].png
+0x6d02228	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNGYH1[1].jpg
+0x6ebd600	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\chartbeat[1].js
+0x7a89f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBKbPoW[1].jpg
+0x7f26c08	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJkfh[1].jpg
+0x83e5320	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BB3QwxS[1].png
+0x8596cb0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNHoac[1].jpg
+0x86cbdc0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\AAz8ell[1].png
+0x8b87ae8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AA6YmDN[1].jpg
+0x9acc328	\Users\hello\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\User Pinned
+0xb0a4ef0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNsdfw[1].jpg
+0xb0aa1b0	\Users\hello\AppData\Local\Microsoft\Feeds\{5588ACFD-6436-411B-A5CE-666AE6A92D3D}~\WebSlices~\Web Slice Gallery~.feed-ms
+0xb0aa790	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_96.db
+0xb0dc1a8	\Users\hello\AppData\Local\Microsoft\Internet Explorer\frameiconcache.dat
+0xb6e3c90	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAAFzv2[1].jpg
+0xbd30038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BByZwCc[1].png
+0xbe20b10	\Users\hello\Desktop
+0xbe20f18	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBLK5Av[1].jpg
+0xca54b38	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNGiJT[1].jpg
+0xd02db40	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNHlbE[1].jpg
+0xd0ab1d8	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506
+0xd8c8260	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_1024.db
+0xf0bf668	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\F5F320A94D4D2B4465D8F17E2BB2D351_36AEE29F0EECA09ACF39D99EC5491A0B
+0x10221f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\async_usersync[1].htm
+0x102dfb10	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAnF4Us[2].png
+0x102dfbc8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAv3puW[1].png
+0x12a48348	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\ErrorPageTemplate[2]
+0x12e40808	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNDIFT[1].jpg
+0x13c3cf80	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\EDC238BFF48A31D55A97E1E93892934B_C20E0DA2D0F89FE526E1490F4A2EE5AB
+0x14ec5038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBhDx7y[1].png
+0x15b99eb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBGkJie[1].jpg
+0x1617dcc8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AApQQFA[1].jpg
+0x17250200	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\a11e6044[1].js
+0x18786f80	\Users\hello\ntuser.dat.LOG2
+0x18c3fcf8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBERG9W[2].png
+0x1b7ff748	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\ff9070db[1].js
+0x1bd1e260	\Users\hello\NTUSER.DAT
+0x1ceb2218	\Device\HarddiskVolume2\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat{37623d13-b7d2-11e8-a0a7-080027b4bf34}.TM
+0x1cf22038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BByCIyx[1].png
+0x1e2c8268	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\th[1].jpg
+0x1eda3768	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAk9qxK[1].jpg
+0x1f39da10	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAAyVco[1].png
+0x1fb6b188	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNF1Ri[1].jpg
+0x1fb6be08	\Users\hello\AppData\Roaming\Microsoft\Windows\Recent\desktop.ini
+0x2121ef80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBLJZvE[1].jpg
+0x21976230	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBMBw7R[1].jpg
+0x236b3888	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BByplKS[1].jpg
+0x248afc70	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNEZF3[1].jpg
+0x24ab81d0	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\IW1V2PSI.txt
+0x253c8e38	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\024823B39FBEACCDB5C06426A8168E99_D14B1CE36D9D0F93A634A5E9E22B442B
+0x25585ba0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\f1d86b5a[1].js
+0x25663f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAAET6c[1].jpg
+0x257ccf80	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.001\ResultReport.xml
+0x25901118	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\5457A8CE4B2A7499F8299A013B6E1C7C_CE50F893881D43DC0C815E4D80FAF2B4
+0x25b85320	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\F5F320A94D4D2B4465D8F17E2BB2D351_465EC75329221BC02D1F06382C86DFC0
+0x260c9778	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBHTMsJ[2].png
+0x260c9dc0	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu
+0x266f4d48	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNBRBi[1].jpg
+0x26a1e038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAtnxhd[2].png
+0x27808f80	\Users\hello\AppData\LocalLow\Microsoft\Internet Explorer\DOMStore\3P0VSFMN\www.msn[1].xml
+0x2784c038	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.000\NetworkDiagnost
+0x278bec70	\Users\hello\AppData\Local\Microsoft\Feeds Cache\index.dat
+0x27e86108	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJgPd[1].jpg
+0x28a87da0	\Users\hello\Favorites\Links\desktop.ini
+0x29523f80	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
+0x29685a10	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\7ERBNY2Q.txt
+0x29c94920	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\th[1].jpg
+0x2a011678	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNF4cB[1].jpg
+0x2a02b5b0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNFjFm[1].png
+0x2ac20f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNBYAb[1].jpg
+0x2b627440	\Users\hello\Links\desktop.ini
+0x2b88eec8	\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat{37623d13-b7d2-11e8-a0a7-080027b4bf34}.TM.blf
+0x2c13bf80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AA429M5[1].png
+0x2c14af80	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
+0x2c320f80	\Users\hello\AppData\Local\GDIPFONTCACHEV1.DAT
+0x2c326368	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBxWcHH[2].png
+0x2c3caf80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNIFUX[1].jpg
+0x2c69aef0	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessories\Notepad.lnk
+0x2c80e430	\Users\hello\AppData\Local\Microsoft\Feeds\{5588ACFD-6436-411B-A5CE-666AE6A92D3D}~\WebSlices~\Suggested Sites~.feed-ms
+0x2c80e980	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBIKQD9[2].png
+0x2d280880	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNIPFt[1].jpg
+0x2d95deb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\AntiPhishing\2CEDBFBC-DBA8-43AA-B1FD-CC8E6316E3E2.dat
+0x2e001a80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNJ10d[1].jpg
+0x2e08d5e0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\ea8fe300[1].js
+0x2e0f8c68	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\AAu1zAZ[1].png
+0x2e751358	\Users\hello\AppData\Local\Microsoft\Windows\History\History.IE5\MSHist012018093020181001\index.dat
+0x2e791880	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\ast[1].js
+0x2e7afef0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\9a358300[2].js
+0x2ea01f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNJ1zn[1].jpg
+0x2ec65038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\close_nor[1]
+0x2ee10c30	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJ3Tx[1].jpg
+0x30318610	\Users\hello\AppData\Local\Temp\D5FD129A-30CA-4FCF-9A33-FD8406C89C65.Diagnose.0.etl
+0x305760b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNCA4y[1].jpg
+0x30d11a08	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAeVG0S[1].png
+0x321cc580	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Content.IE5\GDSS4O43\favicon[1].png
+0x3335f850	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\9e-639daf-68ddb2ab[1]
+0x33cf4b50	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_96.db
+0x34091a68	\Users\hello\AppData\Local\Diagnostics\460911090\latest.cab
+0x34091c38	\Users\hello\AppData\Roaming\Microsoft\Windows\Themes\TranscodedWallpaper.jpg
+0x34091cf0	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\E0F5C59F9FA661F6F4C50B87FEF3A15A
+0x3426d250	\Users\hello\AppData\Roaming\Microsoft\Windows\Recent\AutomaticDestinations\918e0ecb43d17e23.automaticDestinations-ms
+0x34d96038	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.000\results.xsl
+0x3509e038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNHo0v[1].jpg
+0x3509ece0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\AAudq4d[2].png
+0x3517ca40	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BB1gHyb[1].png
+0x35226bb0	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\C1F94CD5CA263ECFB1A4BAB1B832C909
+0x359b2d20	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\9a358300[1].js
+0x35b27038	\Users\hello\Music\desktop.ini
+0x35b27f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\images[3].png
+0x35bdb700	\Device\HarddiskVolume2\Users\hello\NTUSER.DAT{6cced2f1-6e01-11de-8bed-001e0bcd1824}.TM
+0x35ca5eb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\e7-424fe6-8a01ca32[1].txt
+0x35e09f80	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_1024.db
+0x35e34f80	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\E49827401028F7A0F97B5576C77A26CB_7CE95D8DCA26FE957E7BD7D76F353B08
+0x360947a0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\AAiU9xk[1].jpg
+0x366dfd48	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_1024.db
+0x366dfe00	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAxUfWQ[1].png
+0x373ab100	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\F5F320A94D4D2B4465D8F17E2BB2D351_465EC75329221BC02D1F06382C86DFC0
+0x37c13170	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\desktop.ini
+0x37fb3ec8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNIKUP[1].jpg
+0x380bf158	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNJ4FA[1].jpg
+0x381c5278	\Users\hello\AppData\Local\Microsoft\Windows\Caches\{AFBF9F1A-8EE8-4C77-AF34-C647E37CA0D9}.1.ver0x0000000000000001.db
+0x385d3958	\Users\hello\Desktop\OSForensics.lnk
+0x3880ccf8	\Users\hello\NTUSER.DAT{6cced2f1-6e01-11de-8bed-001e0bcd1824}.TM.blf
+0x38a58e20	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
+0x38a98038	\Users\hello\AppData\Local\IconCache.db
+0x38a98310	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJ157[1].jpg
+0x38a98410	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNImL7[1].jpg
+0x38c36460	\Users\hello\Favorites\Links\Suggested Sites.url
+0x391b4e20	\Users\hello\AppData\Local\Microsoft\Windows\WER\ReportQueue\NonCritical_Microsoft Window_bd5996727e9ea1acda90841fa2c99a88df4fb9d6_cab_08fcfd1b\Report.wer.tmp
+0x391c8dd0	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\F5F320A94D4D2B4465D8F17E2BB2D351_09CFB8FD9F140B85E06F870CBAEB0236
+0x391c8f80	\Users\hello\AppData\Roaming\Microsoft\Protect\CREDHIST
+0x392291f8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAmir2O[1].png
+0x394e2398	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BB1ikaJ[1].png
+0x394e26d8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBMYVj9[1].jpg
+0x3988b4c8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNHAuR[1].jpg
+0x39befce0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNIUsT[1].jpg
+0x3a11edd0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BB93Uyk[1].png
+0x3a39ef80	\Users\hello\AppData\Local\Microsoft\Internet Explorer\Recovery\Last Active\{ECDB60CD-C493-11E8-87F7-080027B4BF34}.dat
+0x3a721ef0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNxvgP[1].jpg
+0x3a9d6850	\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat{37623d13-b7d2-11e8-a0a7-080027b4bf34}.TMContainer00000000000000000002.regtrans-ms
+0x3b15f560	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\errorPageStrings[1]
+0x3be99208	\Users\hello\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\Windows Explorer.lnk
+0x3be993f0	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_sr.db
+0x3c49d118	\Users\hello\AppData\Roaming\Microsoft\Windows\SendTo\Fax Recipient.lnk
+0x3c4cb1b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAuX2db[1].jpg
+0x3c4cb270	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\google_com[2].htm
+0x3ca00f80	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Administrative Tools\desktop.ini
+0x3d005e28	\Users\hello\AppData\Roaming\Microsoft\Protect\S-1-5-21-1561635118-1629115159-3544182152-1000\91389998-2add-4ffa-a946-9bff042cdc4a
+0x3d0069f0	\Users\hello\AppData\Local\Temp\~PI6CE7.tmp
+0x3d009038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BB1rL2C[1].png
+0x3d00a038	\Users\hello\Documents\desktop.ini
+0x3d020298	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNFCcs[1].jpg
+0x3d021290	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\C86BD7751D53F10F65AAAD66BBDF33C7
+0x3d0297d0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNEJCZ[1].jpg
+0x3d02ff80	\Users\hello\AppData\Local\Microsoft\Credentials
+0x3d031e58	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAjaOfy[1].png
+0x3d032a80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAsQznf[1].png
+0x3d034340	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\AAxUuoc[1].png
+0x3d03d460	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBMnbm6[1].jpg
+0x3d03f758	\Users\hello\AppData\Roaming\Microsoft\Windows\PrivacIE\Low\index.dat
+0x3d048270	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAmaIKF[1].jpg
+0x3d048eb8	\Users\hello\NTUSER.DAT{6cced2f1-6e01-11de-8bed-001e0bcd1824}.TMContainer00000000000000000001.regtrans-ms
+0x3d0495d0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNCKxY[1].jpg
+0x3d04b988	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.000\results.xml
+0x3d0599f8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNIOSW[1].jpg
+0x3d05d038	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
+0x3d060d48	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\8890A77645B73478F5B1DED18ACBF795_C090A8C88B266C6FF99A97210E92B44D
+0x3d0614e0	\Users\hello\AppData\Roaming\Microsoft\Protect\S-1-5-21-1561635118-1629115159-3544182152-1000\Preferred
+0x3d064110	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\e151e5[1].gif
+0x3d065038	\Users\hello\AppData\Roaming\Microsoft\Windows\Recent\evilscript.lnk
+0x3d06be60	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAAExMK[1].jpg
+0x3d06e2f8	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\6BADA8974A10C4BD62CC921D13E43B18_D9817BD5013875AD517DA73475345203
+0x3d077330	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\images[3].png
+0x3d078648	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJwHt[1].jpg
+0x3d092498	\Users\hello\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\Windows Media Player.lnk
+0x3d095460	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNEUuH[1].jpg
+0x3d09a960	\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat.LOG2
+0x3d09e390	\Users\hello\Favorites\desktop.ini
+0x3d09e588	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\index.dat
+0x3d09ff80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BB38NsQ[2].png
+0x3d0a8038	\Users\hello\Links\Desktop.lnk
+0x3d0ab228	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\40e1b425[1].js
+0x3d0adeb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAb8qlb[1].jpg
+0x3d0b8450	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_sr.db
+0x3d0c0f80	\Users\hello\ntuser.dat.LOG1
+0x3d0c7188	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJftP[1].jpg
+0x3d0cb0c8	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_256.db
+0x3d0d5220	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BB1kvzy[1].png
+0x3d0d9c30	\Users\hello\AppData\Local\Microsoft\Windows\History\Low\History.IE5\MSHist012018093020181001\index.dat
+0x3d0e4f18	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\64DCC9872C5635B1B7891B30665E0558_5552C20A2631357820903FD38A8C0F9F
+0x3d0e5038	\Users\hello\AppData\Roaming\Microsoft\SystemCertificates\My
+0x3d0e5260	\Users\hello\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\User Pinned
+0x3d0e5630	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.001\NetworkConfiguration.cab
+0x3d0e78b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBs3kd9[1].png
+0x3d0eb228	\Users\hello\AppData\Local\Microsoft\Windows\WER\ERC
+0x3d0ed0c8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNERja[1].jpg
+0x3d0ed210	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_idx.db
+0x3d0ee810	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_96.db
+0x3d0ef038	\Users\hello\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\Internet Explorer.lnk
+0x3d0f2b30	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Maintenance\Desktop.ini
+0x3d0fc1c0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\ae00a169[1].js
+0x3d105f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNG53k[1].jpg
+0x3d1066d0	\Users\hello\AppData\Local\Microsoft\Windows\Burn
+0x3d10ae50	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBxNTF6[1].jpg
+0x3d10af80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\images[3].png
+0x3d10c9c0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNGYTa[1].jpg
+0x3d10fd50	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAAH1pb[1].png
+0x3d110378	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\5457A8CE4B2A7499F8299A013B6E1C7C_CE50F893881D43DC0C815E4D80FAF2B4
+0x3d118c98	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNHaGH[1].jpg
+0x3d122dc0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBMmU9X[1].jpg
+0x3d129dc0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBMQvPZ[1].jpg
+0x3d138f80	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\F5F320A94D4D2B4465D8F17E2BB2D351_CD28501F0D15EED42C1B52EF0E89120C
+0x3d14ef80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\555973[1].eot
+0x3d15e540	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\jquery-1.11.1.min[1].js
+0x3d162e10	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBGLGhu[1].png
+0x3d16c248	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNHkc5[1].jpg
+0x3d16dd00	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBHX57H[1].jpg
+0x3d16f650	\Users\hello\Pictures\desktop.ini
+0x3d17ace0	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\024823B39FBEACCDB5C06426A8168E99_D14B1CE36D9D0F93A634A5E9E22B442B
+0x3d184ec8	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\index.dat
+0x3d198038	\Users\hello\AppData\Local\Microsoft\Feeds\FeedsStore.feedsdb-ms
+0x3d199f80	\Users\hello\AppData\Local\Temp\FXSAPIDebugLogFile.txt
+0x3d19a6d8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\a0348fbc[1].js
+0x3d19cf80	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessories\Command Prompt.lnk
+0x3d19f8e0	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\6BADA8974A10C4BD62CC921D13E43B18_BEB37ABADF39714871232B4792417E04
+0x3d1b0370	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNCRO8[1].jpg
+0x3d1b2038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNJ3xV[1].jpg
+0x3d1bcd30	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\httpErrorPagesScripts[1]
+0x3d1c27b0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNFvDa[1].jpg
+0x3d1cc038	\Users\hello\AppData\Roaming\Microsoft\Windows\IETldCache\index.dat
+0x3d1d3038	\Users\hello\AppData\Roaming\Microsoft\Windows\Recent\vip.lnk
+0x3d1d4f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAAEFGE[1].jpg
+0x3d1e8038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Sqm\iesqmdata0.sqm
+0x3d34f828	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\1E93EB85517745328042CC61DC9EBB23
+0x3d35a860	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAxFIZZ[1].jpg
+0x3d35e038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBwk1ga[1].jpg
+0x3d35eda8	\Users\hello\Saved Games\desktop.ini
+0x3d36e038	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.001\D5FD129A-30CA-4FCF-9A33-FD8406C89C65.Diagnose.0.etl
+0x3d36ec48	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBM02Az[1].jpg
+0x3d3723b0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\nav_logo229[1].png
+0x3d379808	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAoOU2J[1].png
+0x3d388dc0	\Users\hello\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\desktop.ini
+0x3d389bd0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\background_gradient[1]
+0x3d3a6470	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\images[2].jpg
+0x3d3ac278	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_256.db
+0x3d3b3038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\images[1].png
+0x3d3bc038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBLK355[2].jpg
+0x3d3c0f80	\Users\hello\Desktop\DumpIt\HELLO-PC-20180930-094543.raw
+0x3d3c18c8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNIJuq[1].jpg
+0x3d3cea58	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_256.db
+0x3d3e5190	\Users\hello\AppData\Local\Microsoft\Windows\WindowsUpdate.log
+0x3d3e6b98	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNEPfb[1].jpg
+0x3d3e9678	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBK17mQ[1].jpg
+0x3d3eae90	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBKIJow[1].jpg
+0x3d3f0b50	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_96.db
+0x3d3f2d88	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAxsr2g[1].png
+0x3d4000d0	\Users\hello\AppData\Roaming\Microsoft\Windows\Libraries\desktop.ini
+0x3d405038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\images[1].jpg
+0x3d434f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\images[1].jpg
+0x3d445650	\Users\hello\AppData\Roaming\Microsoft\Windows\SendTo\Desktop.ini
+0x3d450aa0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\images[1].png
+0x3d454378	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\E7CXUBW0.txt
+0x3d454c08	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNAC6D[1].jpg
+0x3d456410	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNJq2q[1].jpg
+0x3d46c3c8	\Users\hello\Desktop
+0x3d47d688	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\favcenter[1]
+0x3d481788	\Users\hello\Desktop\DumpIt
+0x3d489c90	\Users\hello\Desktop\DumpIt\DumpIt.exe
+0x3d48b450	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBLK83N[1].jpg
+0x3d48d6c8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\tabswelcome[1]
+0x3d49d160	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu
+0x3d4a63b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AA8NVq8[1].jpg
+0x3d4ab720	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Content.IE5\20S0Y273\favicon[1].png
+0x3d4c0138	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessories\Desktop.ini
+0x3d4c0cc0	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_1024.db
+0x3d4c2878	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_256.db
+0x3d4c92e8	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\3QXXZB2K.txt
+0x3d4c9e28	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\desktop.ini
+0x3d4f30f0	\Users\hello\AppData\Roaming\Microsoft\Windows\Libraries
+0x3d4f53a8	\Users\hello\AppData\Local\Microsoft\Windows\WER\ReportArchive
+0x3d4fc5f8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\collapse_nor[1]
+0x3d4fe540	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNFxe1[1].jpg
+0x3d4fed80	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\94308059B57B3142E455B38A6EB92015
+0x3d4feef0	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.001\NetworkDiagnost
+0x3d767e60	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\images[1].jpg
+0x3d76c458	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAywSGf[1].png
+0x3d7764f8	\Users\hello\AppData\Local\Microsoft\Windows\History\desktop.ini
+0x3d77a800	\Users\hello\Favorites\Links for United States\desktop.ini
+0x3d7a3c98	\Users\hello\AppData\Local\Microsoft\Internet Explorer\Recovery\Last Active\{ECDB60CC-C493-11E8-87F7-080027B4BF34}.dat
+0x3d7b08b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BB2CvsR[1].png
+0x3d7b1d38	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNGPRs[1].jpg
+0x3d7b2f80	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_sr.db
+0x3d7b41c8	\Users\hello\AppData\Roaming\Microsoft\Credentials
+0x3d7b4410	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJa77[1].jpg
+0x3d7b4dd0	\Users\hello\Videos\desktop.ini
+0x3d7b9688	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_256.db
+0x3d7c2a90	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNITGt[1].jpg
+0x3d7c3eb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAxlHiU[2].png
+0x3d7c9f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\images[2].png
+0x3d7cac38	\Users\hello\AppData\Local\Microsoft\Windows\WindowsUpdate.log
+0x3d7cc710	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\top[1]
+0x3d7d0038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAbCQ89[1].png
+0x3d7d61b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNE3Vr[1].jpg
+0x3d7d7a60	\Users\hello\AppData\Local\Temp\~PI6C98.tmp
+0x3d7ddf80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBB2GRU[1].png
+0x3d7de3f8	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\F5F320A94D4D2B4465D8F17E2BB2D351_F29952B489D3FEF591E7BC8DA416DC2D
+0x3d7de630	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Content.IE5\index.dat
+0x3d7e6960	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\BP1T1L21.txt
+0x3d7e8cc0	\Users\hello\Searches\desktop.ini
+0x3d7ef278	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAAGr67[1].jpg
+0x3d7f0508	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\images[2].png
+0x3d7f2480	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBLK55w[2].jpg
+0x3d7f2f80	\Users\hello\AppData\Roaming\Microsoft\Windows\Recent\suspision1.lnk
+0x3d7fc7e0	\Device\HarddiskVolume2\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat{37623d13-b7d2-11e8-a0a7-080027b4bf34}.TM
+0x3d7ffa40	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBnaAcw[1].png
+0x3da189d0	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_sr.db
+0x3da227a0	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_idx.db
+0x3da25768	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\images[2].jpg
+0x3da26e30	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\desktop.ini
+0x3da28a00	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAvcS6D[2].png
+0x3da2dc48	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+0x3da2e3d0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBLJOGQ[1].jpg
+0x3da47828	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBnGKDa[1].png
+0x3da48f80	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessories\System Tools\Desktop.ini
+0x3da4b270	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
+0x3da5fa98	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\X1FN6ESA.txt
+0x3da607d0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBKRXCg[1].jpg
+0x3da66670	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\5080DC7A65DB6A5960ECD874088F3328_2908F682DFC81A793BD240CF29711C77
+0x3da6d610	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNG255[1].jpg
+0x3da6ef80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAxbTyQ[1].jpg
+0x3da72558	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJ6TH[1].jpg
+0x3da75220	\Users\hello\AppData\Roaming\Microsoft\Windows\Printer Shortcuts
+0x3da7b378	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBLJZyB[1].jpg
+0x3da7f038	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessories\Accessibility\Desktop.ini
+0x3da95ac8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBlOfd2[1].png
+0x3da9a4e0	\Users\hello\Downloads\desktop.ini
+0x3da9e200	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBLKavc[1].jpg
+0x3da9e420	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\6BADA8974A10C4BD62CC921D13E43B18_D9817BD5013875AD517DA73475345203
+0x3daa0650	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_sr.db
+0x3daa0ae0	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\F5F320A94D4D2B4465D8F17E2BB2D351_A55641155D3D0C1CCE1FA04BE6325E53
+0x3daa76e0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNEY53[1].jpg
+0x3dab2e88	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAA8PBm[1].png
+0x3dab4f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\images[4].png
+0x3dac0d90	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\images[2].png
+0x3dac3538	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBz3ebk[1].png
+0x3dac5bb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBGeUhP[1].png
+0x3dacf638	\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat.LOG1
+0x3dae0e80	\Users\hello\AppData\Local\Microsoft\Windows\History\Low\History.IE5\MSHist012018091020180917\index.dat
+0x3daece28	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBLK1xO[1].jpg
+0x3daf5a88	\Users\hello\Favorites\Links\Web Slice Gallery.url
+0x3daffc18	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\AE17481ABA314355C943998B3AB00285_800DB3F82AB8398249D372CD4F78D5ED
+0x3db09178	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_96.db
+0x3db09d30	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBDqLgz[1].jpg
+0x3db0f6f8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNHz9U[1].jpg
+0x3dcf3f18	\Users\hello\Desktop\DumpIt\DumpIt.exe
+0x3dcffa68	\Users\hello\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Accessories\Accessibility\Magnify.lnk
+0x3dd01b00	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNIVPI[1].jpg
+0x3dd09038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNIn3t[1].jpg
+0x3dd312e8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\down[1]
+0x3dd33570	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\BC3EBA4E46329F29E449DFA191208FBF_D3BF86EFA8B770A03E37588382AF4757
+0x3de02ec8	\Device\HarddiskVolume2\Users\hello\NTUSER.DAT{6cced2f1-6e01-11de-8bed-001e0bcd1824}.TM
+0x3de04e28	\Users\hello\AppData\Local\Microsoft\Windows\History\History.IE5\MSHist012018093020181001\index.dat
+0x3de05770	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBLJUvN[1].jpg
+0x3de05eb8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\images[1].png
+0x3de09418	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBEXXWe[1].jpg
+0x3de10ec8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNGQ8T[1].jpg
+0x3de128b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBLK5AX[2].jpg
+0x3de150c0	\Users\hello\AppData\Roaming\Microsoft\Windows\Libraries
+0x3de17140	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\hello@google[3].txt
+0x3de1b5f0	\Users\hello\Desktop\evilscript.py.py
+0x3de20e30	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\search[2].htm
+0x3de22750	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBm6wTz[1].jpg
+0x3de24400	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\dnserror[1]
+0x3de26928	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNEw0q[1].jpg
+0x3de27150	\Users\hello\AppData\Roaming\Microsoft\Windows\Printer Shortcuts
+0x3de27cc0	\Users\hello\AppData\LocalLow\Microsoft\Internet Explorer\DOMStore\index.dat
+0x3de2a4e0	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_idx.db
+0x3de2ad18	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAnEFzE[1].png
+0x3de2c168	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\expand_nor[1]
+0x3de2ff80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAnEFDE[1].png
+0x3de3e9f0	\Users\hello\AppData\Roaming\Microsoft\Windows\Recent\AutomaticDestinations\1b4dd67f29cb1962.automaticDestinations-ms
+0x3de41d00	\Users\hello\Desktop\desktop.ini
+0x3de467f8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBLK10L[1].jpg
+0x3de4d9d0	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\BE0ALKBZ.txt
+0x3de4ff80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Content.IE5\6WWY5G0B\favicon[1].ico
+0x3de582b8	\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat
+0x3de59dc8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNJ8p1[1].jpg
+0x3de5a7a0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AA7S9LS[1].png
+0x3de5e6c0	\Users\hello\AppData\Local\Microsoft\Windows\History\Low\History.IE5\index.dat
+0x3de646e0	\Users\hello\Desktop
+0x3de651f8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\NewTabPageScripts[1]
+0x3de6c598	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\AAgnIPB[2].png
+0x3de6d548	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AA8UVz6[1].png
+0x3de7c408	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\DA3B6E45325D5FFF28CF6BAD6065C907_11DFF9D6FF0FF3BEF27F47941FBD83A5
+0x3de7d640	\Users\hello\AppData\Roaming\Microsoft\Windows\IETldCache\Low\index.dat
+0x3de87340	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.000\ResultReport.xml
+0x3de88f80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNIO9V[1].jpg
+0x3de8ca38	\Users\hello\AppData\Local\Microsoft\Windows\Caches\cversions.1.db
+0x3de8e938	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\rs=ACT90oGnvXRFZYjT7Rt3rg8H3ZiBguMEbA[1]
+0x3de97780	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AA3l67H[1].png
+0x3de9a600	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\AAqOWpU[1].png
+0x3de9aa60	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_1024.db
+0x3de9ac48	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\images[3].png
+0x3de9d728	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\CFE86DBBE02D859DC92F1E17E0574EE8_FDB452422670E72EDD3FB3D65568F821
+0x3dea2990	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNIIUH[1].jpg
+0x3dea63d0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAyx79e[1].png
+0x3deac6a8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNJ6t7[1].jpg
+0x3deafc98	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\EPWAWUMI.txt
+0x3debaf80	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\ACF244F1A10D4DBED0D88EBA0C43A9B5_16756CC7371BB76A269719AA1471E96C
+0x3debeb08	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AAAGCh0[1].png
+0x3dec4f80	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_idx.db
+0x3dec6130	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBp3Aju[1].png
+0x3decc188	\Users\hello\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\desktop.ini
+0x3decf6e0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBp3iwY[1].png
+0x3ded06f8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBwjePR[1].jpg
+0x3ded2788	\Users\hello\Links\Downloads.lnk
+0x3ded45c0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\AAm2AVV[1].jpg
+0x3dedf278	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\MSIMGSIZ.DAT
+0x3dee41b8	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBNDogu[1].jpg
+0x3def3340	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\AA93c5h[1].jpg
+0x3def96c0	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\LWI9BFUE.txt
+0x3defe1b8	\Users\hello\NTUSER.DAT{6cced2f1-6e01-11de-8bed-001e0bcd1824}.TMContainer00000000000000000002.regtrans-ms
+0x3defee28	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\googlelogo_white_background_color_272x92dp[1].png
+0x3df07780	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\index.dat
+0x3df09cb8	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\7423F88C7F265F0DEFC08EA88C3BDE45_D975BBA8033175C8D112023D8A7A8AD6
+0x3df0b350	\Users\hello\AppData\Local\Microsoft\Windows\UsrClass.dat{37623d13-b7d2-11e8-a0a7-080027b4bf34}.TMContainer00000000000000000001.regtrans-ms
+0x3df0b7f8	\Users\hello\AppData\Local\Microsoft\Windows\Burn
+0x3df12038	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\images[1].png
+0x3df14490	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBlF6Gp[1].jpg
+0x3df24de0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\noConnect[2]
+0x3df5fb20	\Users\hello\AppData\Local\Microsoft\Windows\Burn\Burn\desktop.ini
+0x3e16d6f0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\BBvImZx[1].png
+0x3e17cb60	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.001\results.xsl
+0x3e183700	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\F5F320A94D4D2B4465D8F17E2BB2D351_CD28501F0D15EED42C1B52EF0E89120C
+0x3e1d3798	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\images[4].png
+0x3e1e9360	\Users\hello\Desktop
+0x3e1ece70	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\images[2].png
+0x3e1ecf80	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BB3QOwK[2].png
+0x3e1f1168	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\BBNEWrT[1].jpg
+0x3e1f20f0	\Users\hello\Contacts\desktop.ini
+0x3e1f2338	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\58BRAMBY\help_16[1]
+0x3e1f2438	\Users\hello\AppData\Roaming\Microsoft\Windows\Cookies\Low\hello@msn[2].txt
+0x3e1f52f0	\Users\hello\Downloads\python-2.7.15.msi
+0x3e1f5e28	\Users\hello\AppData\Local\Diagnostics\460911090\2018093009.001\results.xml
+0x3e1f8c68	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\T98W2EYD\AAaVsRx[1].jpg
+0x3e1f8e70	\Users\hello\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\CFE86DBBE02D859DC92F1E17E0574EE8_FDB452422670E72EDD3FB3D65568F821
+0x3e1f93b0	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\OSX2XZOX\BBNJjTL[1].jpg
+0x3e6f0710	\Users\hello\AppData\Local\Microsoft\Windows\Explorer\thumbcache_idx.db
+0x3e708658	\Users\hello\AppData\Local\Microsoft\Windows\Temporary Internet Files\Low\Content.IE5\QMRBR07P\BBNGa59[1].jpg
+0x3e727490	\Users\hello\AppData\Roaming\Microsoft\Windows\Recent\evilscript.py.lnk
+0x3e727e50	\Users\hello\Desktop\vip.txt

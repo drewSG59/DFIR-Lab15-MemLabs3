@@ -1,0 +1,45 @@
+Volatility 3 Framework 2.28.2
+
+PID	Process	Args
+
+4	System	-
+260	smss.exe	\SystemRoot\System32\smss.exe
+340	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+380	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+388	wininit.exe	wininit.exe
+424	winlogon.exe	winlogon.exe
+484	services.exe	C:\Windows\system32\services.exe
+492	lsass.exe	C:\Windows\system32\lsass.exe
+500	lsm.exe	C:\Windows\system32\lsm.exe
+588	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch
+648	VBoxService.ex	C:\Windows\System32\VBoxService.exe
+712	svchost.exe	C:\Windows\system32\svchost.exe -k RPCSS
+800	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted
+852	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted
+880	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService
+904	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs
+1236	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService
+1340	spoolsv.exe	C:\Windows\System32\spoolsv.exe
+1368	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork
+1488	svchost.exe	C:\Windows\System32\svchost.exe -k utcsvc
+1516	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation
+876	LogonUI.exe	"LogonUI.exe" /flags:0x1
+292	sppsvc.exe	C:\Windows\system32\sppsvc.exe
+440	svchost.exe	C:\Windows\System32\svchost.exe -k secsvcs
+1184	SearchIndexer.	C:\Windows\system32\SearchIndexer.exe /Embedding
+4816	taskhost.exe	"taskhost.exe"
+3028	dwm.exe	"C:\Windows\system32\Dwm.exe"
+5300	explorer.exe	C:\Windows\Explorer.EXE
+3064	VBoxTray.exe	"C:\Windows\System32\VBoxTray.exe" 
+5644	wuauclt.exe	"C:\Windows\system32\wuauclt.exe"
+1016	msiexec.exe	C:\Windows\system32\msiexec.exe /V
+5652	msiexec.exe	-
+4724	TrustedInstall	C:\Windows\servicing\TrustedInstaller.exe
+5996	audiodg.exe	C:\Windows\system32\AUDIODG.EXE 0x830
+5748	SearchProtocol	"C:\Windows\system32\SearchProtocolHost.exe" Global\UsGthrFltPipeMssGthrPipe7_ Global\UsGthrCtrlFltPipeMssGthrPipe7 1 -2147483646 "Software\Microsoft\Windows Search" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT; MS Search 4.0 Robot)" "C:\ProgramData\Microsoft\Search\Data\Temp\usgthrsvc" "DownLevelDaemon" 
+4116	DumpIt.exe	"C:\Users\hello\Desktop\DumpIt\DumpIt.exe" 
+3176	conhost.exe	\??\C:\Windows\system32\conhost.exe "-578845771-1540166818332419906-659764396-174055078882731463-1164958248-211768531
+1008	dllhost.exe	C:\Windows\system32\DllHost.exe /Processid:{76D0CB12-7604-4048-B83C-1005C7DDC503}
+4036	SearchFilterHo	"C:\Windows\system32\SearchFilterHost.exe" 0 512 516 524 65536 520 
+3736	notepad.exe	"C:\Windows\system32\NOTEPAD.EXE" C:\Users\hello\Desktop\evilscript.py
+3432	notepad.exe	"C:\Windows\system32\NOTEPAD.EXE" C:\Users\hello\Desktop\vip.txt
