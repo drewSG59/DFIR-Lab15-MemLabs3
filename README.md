@@ -5,7 +5,7 @@ Kho lưu trữ tổng hợp mã băm toàn vẹn, log phân tích Volatility 3 v
 ## 1. Thông tin Chứng cứ & Toàn vẹn Dữ liệu
 * **Bộ dữ liệu:** MemLabs Lab 3 (*The Evil's Den*) — `MemoryDump_Lab3.raw` (`1.048.510.464` byte)
 * **Hệ điều hành mục tiêu:** Windows 7 SP1 x86 (`7601.19135`, PAE) — `SystemTime`: `2018-09-30 09:47:54 UTC`
-* **Công cụ & môi trường phân tích:** Kali Linux, Volatility 3 Framework `2.28.2` (Python `3.13` venv), `steghide 0.5.1`
+* **Công cụ & môi trường phân tích:** Kali Linux, Volatility 3 Framework `2.28.2` (Python `3.13` venv), `steghide 0.6.0`
 * **MD5 gói nén (`MemLabs-Lab3.7z`):** `c41a03bc57b6965ce3f9dbc9df19ba10`
 * **MD5 ảnh RAM gốc (`MemoryDump_Lab3.raw`):** `ce4e7adc4efbf719888d2c87256d1da3`
 * **SHA-256 ảnh RAM gốc (trước & sau phân tích):** `a43797b924f7de2629dc466f61e3c7edff1484e9ad6ac702bddd4c9d5f4be1e5`
