@@ -1,0 +1,10 @@
+=== STEGHIDE REPRODUCIBILITY VERIFICATION LOG ===
+Timestamp (Local): 2026-12-02 06:56:45 -0500
+Timestamp (UTC):   2026-12-02 11:56:45 UTC
+Tool version:      steghide version 0.6.0
+
+wrote extracted data to "/tmp/tmp.ablv2SqaPi/secret.txt".
+cmp exit code: 0
+16 /tmp/tmp.ablv2SqaPi/secret.txt
+e8a675d96100c8da6e39a338f60405f45ca99c35e7eab19950f6301afbbd0c1d  /tmp/tmp.ablv2SqaPi/secret.txt
+e8a675d96100c8da6e39a338f60405f45ca99c35e7eab19950f6301afbbd0c1d  secret_text.txt
